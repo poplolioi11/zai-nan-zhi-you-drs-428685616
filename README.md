@@ -1,4 +1,4 @@
-# 災難之由（DRS 428685616） / Zai nan zhi you: Transcription Dataset
+# 災難之由(哈佛燕京圖書館 DRS 428685616,約 1875–1911 年印本)轉錄 / Zai nan zhi you: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 428685616，索書號 RAREB TA 1980.2 2136。館目題名為《災難之由》，著錄為中國刊行，年代估在 1875–1911 年間。確切刊年、刊所及作者未見。 [館目](https://id.lib.harvard.edu/alma/990094460650203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_428685616_%E7%81%BD%E9%9A%BE%E4%B9%8B%E7%94%B1.pdf&oldid=1293876361) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428685616)
 
@@ -30,3 +30,13 @@ Claude produced separate readings of p001 and reviewed 21 comparison observation
 曲宸宇（Chu, Chen-Yu）。2026。災難之由（DRS 428685616） / Zai nan zhi you: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/zai-nan-zhi-you-drs-428685616/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24455236) · [系列 DOI](https://doi.org/10.5281/zenodo.24455235)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 2 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/zai-nan-zhi-you-drs-428685616/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
