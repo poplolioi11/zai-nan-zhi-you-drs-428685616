@@ -1,10 +1,9 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "災難之由(哈佛燕京圖書館 DRS 428685616,約 1875–1911 年印本)轉錄 / Zai nan zhi you: Transcription",
+  "title": "災難之由（哈佛燕京圖書館 DRS 428685616，約 1875–1911 年印本）轉錄 / Zai nan zhi you: Transcription",
   "message": "If you use this dataset, cite this version and the source copy.",
-  "version": "0.2.0",
-  "date-released": "2026-11-23",
+  "version": "0.2.1",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,9 +11,9 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "url": "https://github.com/poplolioi11/zai-nan-zhi-you-drs-428685616/releases/tag/v0.2.0",
+  "url": "https://doi.org/10.5281/zenodo.24782915",
   "repository-code": "https://github.com/poplolioi11/zai-nan-zhi-you-drs-428685616",
-  "abstract": "Zai nan zhi you (災難之由) is a Chinese-language woodblock-printed broadside. The catalog records it as printed in China, with an estimated date between 1875 and 1911. The exact date, place of printing, publisher, and author are unknown. Fixed image p001 is the transcription source. It shows the printed title 災難之由 and the vertical text read from right to left. Image p002 is a comparison scan of the same text. The essay opens by defining Shangdi's love for humankind through the analogy of a father's love for his children (\"上帝一大父也\", \"父於子無不愛\", \"上帝於人亦無不愛\"), then lists calamities such as war, epidemics, droughts, and floods. In its middle section it criticizes disorder in human relationships and society. The text asserts that \"when Heaven is angered, calamities descend\" (天怒而災害臨), yet also that Shangdi greatly loves humankind and cannot bear to send down calamities hastily. The essay thus interprets disasters within a framework of divine anger, love, and admonition, and urges people to repent and reform. It closes by continuing its call for self-examination and self-cultivation, ending with a plea that thoughtful readers reflect carefully (吾願有心者其思之其細思之).\n\nThis dataset uses 2 fixed images from Harvard-Yenching Library DRS 428685616. It transcribes the main text from 1 page and documents the comparison image. The AI-reviewed JSON, TXT and TEI transcription retains 12 unresolved comparison items. Full human collation is outstanding.",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 2 source frames and 30 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
   "keywords": [
     "宗教史",
     "History of Religion",
@@ -67,12 +66,20 @@
     "傳教印刷",
     "流行病"
   ],
-  "doi": "10.5281/zenodo.24455236",
-  "identifiers": [
+  "doi": "10.5281/zenodo.24782915",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24455235",
-      "description": "Zenodo series DOI for all versions"
+      "type": "data",
+      "title": "災難之由(DRS 428685616) / Zai nan zhi you: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24455236"
     }
   ]
 }
