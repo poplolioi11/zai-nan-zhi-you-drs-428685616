@@ -1,0 +1,37 @@
+{
+  "title": "災難之由",
+  "series": "10.5281/zenodo.24455235",
+  "version": "0.2.2",
+  "source_doi": "10.5281/zenodo.24782915",
+  "source_zip_sha256": "8e35ec9720ff053a2621c94ee3e618c67f20ed64fb5b5d27814d227007aa5053",
+  "source_document_sha256": "98c089b11996f54467e03c1e1a4af7dbc0c9fd43f870518875674bbe590d5939",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "b5f46534355e6566fc07de23c4554c3b75da5fe9ea0fcfd483d0da4129f3f360",
+      "page": 1,
+      "unit": "p001-u012",
+      "position": {
+        "old": [
+          18,
+          19
+        ],
+        "new": [
+          18,
+          19
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "僭",
+      "after": "僧",
+      "alternative": null,
+      "evidence": "務下人旁右件見兩點及上下兩框，與曾形相符。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}

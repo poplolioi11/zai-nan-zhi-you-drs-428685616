@@ -1,0 +1,17 @@
+{
+  "title": "災難之由",
+  "series": "10.5281/zenodo.24455235",
+  "version": "0.2.2",
+  "source_doi": "10.5281/zenodo.24782915",
+  "source_zip_sha256": "8e35ec9720ff053a2621c94ee3e618c67f20ed64fb5b5d27814d227007aa5053",
+  "source_document_sha256": "98c089b11996f54467e03c1e1a4af7dbc0c9fd43f870518875674bbe590d5939",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 1,
+  "pending": 0,
+  "units": 30,
+  "pages": 2,
+  "characters": 1000
+}
